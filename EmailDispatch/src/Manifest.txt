@@ -1,0 +1,4 @@
+Manifest-Version: 1.0
+Class-Path: ./lib/log4j-1.2.17.jar ./lib/java-mail-1.4.jar ./dist/Data.jar ./dist/BoUtilities.jar .
+Main-Class: com.enigma.emailDispatch.MainEmail
+

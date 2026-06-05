@@ -1,0 +1,4 @@
+Manifest-Version: 1.0
+Class-Path: ./lib/log4j-1.2.17.jar ./dist/Data.jar ./lib/jackson-core-2.15.4.jar ./lib/jackson-databind-2.15.4.jar ./lib/jackson-annotations-2.15.4.jar .
+Main-Class: com.enigma.boUtilities.MainUtilities
+
